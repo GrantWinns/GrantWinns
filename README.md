@@ -30,10 +30,6 @@ I work my butt off, failed, learned, and eventually built and sold that first bu
 
 That win gave me the fuel to launch more ventures, and before I knew it, I was running one of the fastest-growing brands in fashion and apparel, generating nine figures in revenue.
 
-Sounds glamorous for sure? But selling it wasn’t.
-
-That’s the part exited-founders don't tell you...
-
 Success isn’t always fulfilling.
 
 Scaling companies, building brands, and making money didn’t solve the deeper problems.
